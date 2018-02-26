@@ -1,3 +1,5 @@
+# WordPress Plug in Observatory
+
 Welcome to WordPress Plug-in Observatory project. We aim in creating a infrastructure that will combine state of the art software metrics with crowd sourced user experience to an online knowledge base that will help the WordPress enthusiasts and / or professionals built effective, secure and "healthy" websites.
 
 The project was selected for the 5th round of Mozilla Open Leaders program which will run from February to June 2018.
