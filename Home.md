@@ -13,6 +13,6 @@ We are creating a platform which will crowd source experience on using or combin
 ## Useful links
 
 - [Open Canvas](https://docs.google.com/presentation/d/1mA3lTrXo4gmmaws6mnya8IquVIEC9OK9JcxgD829RUg/edit?usp=sharing)
-- [Roadmap]()
+- [Roadmap](https://github.com/socialmind/wordpress-plugin-observatory/wiki/Roadmap)
 
 
