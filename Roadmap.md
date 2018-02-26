@@ -11,6 +11,8 @@ Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. W
 - Choose a licence for the Open Source Software project
 - Perform a preliminary requirement analysis and update roadmap
 
+__Estimated time of delivery:__ End of February, 2018
+
 ### [M2] WordPress plug-in design and implementation
 
 - Create a WordPress skeleton plug-in.
@@ -20,6 +22,8 @@ Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. W
 - Check documentation.
 - Test it.
 - Ship it (to the WordPress.org official repository).
+
+__Estimated time of delivery:__ March 20, 2018
 
 ### [M3] Data collection platform design and implementation
 
@@ -31,7 +35,11 @@ Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. W
 - Test it.
 - Ship it (deploy prototype to a server).
 
+__Estimated time of delivery:__ End of April, 2018
+
 ### [M4] Alpha Version & Continuous Integration 
 
 - Duplicate project to a server as an Aplha version.
 - Plan beta version and revise project requirements based on the feedback for testers.
+
+__Estimated time of delivery:__ First week of May, 2018
