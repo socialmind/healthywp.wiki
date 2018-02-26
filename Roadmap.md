@@ -1,12 +1,8 @@
-Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. 
+Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. We are dividing the work that needs to be done in milestones and describe the main objectives of each milestone. These objectives will, as the project evolves, be mapped to project releases (using Github projects) and analysed to specific tasks so we can easily track out progress.  
 
 ## Milestones
 
 ### [M1] OSS Project Initialization
-
-Prepare all the necessary project and community resources:
-
-__Tasks__
 
 - Clarify project summary / vision
 - Organize project roadmap
@@ -17,12 +13,25 @@ __Tasks__
 
 ### [M2] WordPress plug-in design and implementation
 
-TBA
+- Create a WordPress skeleton plug-in.
+- Analyse / expand (where needed) the requirements for this part of the project.
+- Create preliminary mock-ups for the system under development.
+- Develop the functionality of the plug-in.
+- Check documentation.
+- Test it.
+- Ship it (to the WordPress.org official repository).
 
 ### [M3] Data collection platform design and implementation
 
-TBA
+- Create a skeleton for the platform.
+- Analyse / expand (where needed) the requirements for this part of the project.
+- Create preliminary mock-ups for the system under development.
+- Develop the platform.
+- Check documentation.
+- Test it.
+- Ship it (deploy prototype to a server).
 
-### [M4] Testing & Deployment 
+### [M4] Alpha Version & Continuous Integration 
 
-TBA
+- Duplicate project to a server as an Aplha version.
+- Plan beta version and revise project requirements based on the feedback for testers.
