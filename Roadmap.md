@@ -1,4 +1,4 @@
-Here we attempt to draft a roadmap for WordPresss Plug-in Observatory project. We are dividing the work that needs to be done in milestones and describe the main objectives of each milestone. These objectives will, as the project evolves, be mapped to project releases (using Github projects) and analysed to specific tasks so we can easily track out progress.  
+Here's a roadmap draft for WordPresss Plug-in Observatory project. We are dividing the work that needs to be done in milestones and describe the main objectives of each milestone. These objectives will, as the project evolves, be mapped to project releases (using Github projects) and analysed to specific tasks so we can easily track out progress.  
 
 ## Milestones
 
