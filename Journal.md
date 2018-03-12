@@ -8,8 +8,8 @@
 
 - Github projects added to the project in order to track tasks & milestones.
 - During the week, contacted local experts / meetup organizers for help.
-  - WordPress Plug-In Observatory Project will be presented to the upcoming __WordPress Thessaloniki Meetup__ (March 17, 2018).
-  - WordPress Plug-In Observatory Project will be featured as the case (for hands on experience) at the upcoming __#5 UI/UX Thessaloniki Meetup__ (March 29, 2018). The results of this meetup will be donated to WordPress Plug-In Observatory for its UI/UX design and be applied with the help of the meetup's organizers ([Anthi Malteza](https://twitter.com/Anthi_Mi) & [Ioannis Feneris](https://twitter.com/ifeneris)) who kindly volunteered to help.
+  - WordPress Plug-In Observatory Project will be presented to the __[12th WordPress Thessaloniki Meetup](https://www.meetup.com/Wordpress_skg/events/248349114/)__.
+  - WordPress Plug-In Observatory Project will be featured as the case study (for hands on experience) at the upcoming __[#5 Thessaloniki UX Meetup](https://www.meetup.com/Thessaloniki-UX-Meetup/events/248601762/)__. The results of this meetup will be "donated" to WordPress Plug-In Observatory for its UX design and will be applied with the help of the meetup's organizers ([Anthi Malteza](https://twitter.com/Anthi_Mi) & [Ioannis Feneris](https://twitter.com/ifeneris)) who kindly volunteered to help.
 
 ### February 25, 2018
 
