@@ -1,11 +1,18 @@
 ### March 11,  2018
 
 - Changed license to GNU GPL 3.0 in order for our WordPress plugin to comply with WordPress.org's plugin guidelines (https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/).
+- README.md (v1.0)
+- Code of Conduct (used Mozilla Community Participation Guidelines).
 
 ### March 4, 2018
 
 - Github projects added to the project in order to track tasks & milestones.
+- During the week, contacted local experts / meetup organizers for help.
+  - WordPress Plug-In Observatory Project will be presented to the upcoming WordPress Thessaloniki Meetup (March 17, 2018).
+  - WordPress Plug-In Observatory Project will be featured as the case (for hands on experience) on the upcoming UI/UX Thessaloniki Meetup (March 29, 2018). The results of this meetup will be used for WordPress Plug-In Observatory UI/UX design with the help of the meetup's organizers ([Anthi Malteza](https://twitter.com/Anthi_Mi) & [Ioannis Feneris](https://twitter.com/ifeneris).
 
 ### February 25, 2018
 
+- Open Canvas (v1.0)
+- Roadmap (v1.0)
 - Github project created to host the code and (probably serve) be used as the project management tool.
