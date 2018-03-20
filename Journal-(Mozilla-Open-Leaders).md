@@ -2,8 +2,7 @@
 - Project renamed from WordPress Plug-In Observatory to the more "humane" :P HealthyWP.
 - Created a minimal website for the project at: https://healthywp.wordpress.com/ using the free plan of WordPress.com service.
 - Revised code of conduct using https://www.contributor-covenant.org/version/1/4/code-of-conduct.html
-- Contributing (v1.0) using WordPress.org guidelines (https://make.wordpress.org/core/handbook/contribute/)
-
+- Contributing (v1.0) using http://oss-watch.ac.uk/resources/meritocraticgovernancemodel
 ### March 17, 2018
 - Participated in 12th WordPress Thessaloniki Meetup where I pitched the project (and got quality feedback). Also made an open call for volunteers to help with the project and / or participate to the UX design experiment that will happen on March 29th in Thessaloniki
 - The presentation / elevator pitch is available at: https://www.slideshare.net/krap/healthywp-elevator-pitch-at-the-12th-wordpress-thessaloniki-meetup
