@@ -18,7 +18,7 @@ __Estimated time of delivery:__ End of February, 2018
 - [deferred] Perform a preliminary requirement analysis and update roadmap (40% completed)
 - ~~Create a WordPress skeleton plug-in.~~
 - ~~Analyse / expand (where needed) the requirements for this part of the project.~~
-- [delegated] Create preliminary mock-ups for the system under development. 
+- [delegated @ UX Thessaloniki Meetup, end of March] Create preliminary mock-ups for the system under development. 
 - [deferred] Develop the functionality of the plug-in.
 - [deferred] Check documentation.
 - [deferred] Test it.
