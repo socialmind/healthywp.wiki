@@ -4,24 +4,25 @@ Here's a roadmap draft for WordPresss Plug-in Observatory project. We are dividi
 
 ### [M1] OSS Project Initialization
 
-- Clarify project summary / vision
-- Organize project roadmap
-- Create Github repository for the project
-- Choose an Open Source governance model for the project
-- Choose a licence for the Open Source Software project
-- Perform a preliminary requirement analysis and update roadmap
+- ~~Clarify project summary / vision~~
+- ~~Organize project roadmap~~
+- ~~Create Github repository for the project~~
+- ~~Choose an Open Source governance model for the project~~
+- ~~Choose a licence for the Open Source Software project~~
+- [defered] Perform a preliminary requirement analysis and update roadmap
 
 __Estimated time of delivery:__ End of February, 2018
 
 ### [M2] WordPress plug-in design and implementation
 
-- Create a WordPress skeleton plug-in.
-- Analyse / expand (where needed) the requirements for this part of the project.
-- Create preliminary mock-ups for the system under development.
-- Develop the functionality of the plug-in.
-- Check documentation.
-- Test it.
-- Ship it (to the WordPress.org official repository).
+- Perform a preliminary requirement analysis and update roadmap
+- ~~Create a WordPress skeleton plug-in.~~
+- ~~Analyse / expand (where needed) the requirements for this part of the project.~~
+- [delegated] Create preliminary mock-ups for the system under development.
+- [defered] Develop the functionality of the plug-in.
+- [defered] Check documentation.
+- [defered] Test it.
+- [defered] Ship it (to the WordPress.org official repository).
 
 __Estimated time of delivery:__ March 20, 2018
 
