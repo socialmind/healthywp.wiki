@@ -29,7 +29,7 @@ __Estimated time of delivery:__ March 20, 2018
 ### [M3] Finalization of plug-in implementation & MVP for data collection platform
 
 - HealthyWP / WordPress Plug-in 
-  - Develop the functionality of the WordPress plug-in.
+  - Develop the functionality of the WordPress plug-in based on UX research!
   - Check documentation.
   - Test it.
   - Ship it (to the WordPress.org official repository).
