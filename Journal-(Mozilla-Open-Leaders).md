@@ -1,3 +1,5 @@
+### March 26, 2018
+- WordPress plug-in code initialized using: [WordPress Plug-In Boilerplate Generator](https://wppb.me/)
 ### March 19, 2018
 - Project renamed from WordPress Plug-In Observatory to the more "humane" :P HealthyWP.
 - Created a minimal website for the project at: https://healthywp.wordpress.com/ using the free plan of WordPress.com service.
