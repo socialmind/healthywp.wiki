@@ -1,3 +1,7 @@
+### April 2, 2018
+- Working to WordPress plugin data extraction.
+- Waiting for the results from the UX workshop (soft deadline: April 15)
+
 ### March 29, 2018
 - Participated in 5th UX Thessaloniki Meetup where I pitched the project (and got additional feedback). Also made an open call for volunteers. DUring the meetup we had the chance to practise UX Research and Design methods: 
   - User Interview
