@@ -1,3 +1,10 @@
+### April 30, 2018 
+- Basic business logic of the WP plug-in.
+
+### April 24, 2018
+- Results from UX workshop.
+- Started working on https://healthywp.wordpress.com/
+
 ### April 2, 2018
 - Working to WordPress plugin data extraction.
 - Waiting for the results from the UX workshop (soft deadline: April 15)
