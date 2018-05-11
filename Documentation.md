@@ -9,5 +9,7 @@ We have based HealthyWP plugin archtecture to the [WordPress Plugin Boilerplate]
 
 Since most of the functionality is happening to the administration side (WordPress dashboard), the parts of the code that you are probably going to need to work week are the following: 
 
-- The ''' admin ''' folder: The place where we put functionality regarding to HealthyWP plugin's page on the dashboard and or other pages of the dashboard.
+- The 
+'''admin''' 
+folder: The place where we put functionality regarding to HealthyWP plugin's page on the dashboard and or other pages of the dashboard.
 - The '''includes/class-healthywp.php''' file: Here we define the WordPress hooks and filters about both the admin and the public parts. 
