@@ -6,3 +6,8 @@ On a second level we intend on extending the platform to make use of state of th
 We have based HealthyWP plugin archtecture to the [WordPress Plugin Boilerplate](http://wppb.io/). If you are not familiar with WordPress Pluging Boilerplate you encourage you to have a look at the following, well written guidelines:
 * [Speed up Development Using the WordPress Plugin Boilerplate](https://www.sitepoint.com/wordpress-plugin-boilerplate/)
 * [The WordPress Plugin Boilerplate Part 2: Developing a Plugin](https://www.sitepoint.com/wordpress-plugin-boilerplate-part-2-developing-a-plugin/)
+
+Since most of the functionality is happening to the administration side (WordPress dashboard), the parts of the code that you are probably going to need to work week are the following: 
+
+- The '''admin''' folder: The place where we put functionality regarding to HealthyWP plugin's page on the dashboard and or other pages of the dashboard.
+- The '''includes/class-healthywp.php''' file: Here we define the WordPress hooks and filters about both the admin and the public parts. 
