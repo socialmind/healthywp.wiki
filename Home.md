@@ -1,8 +1,8 @@
-# WordPress Plug in Observatory
+# HealthyWP Summary
 
-Welcome to WordPress Plug-in Observatory project. We aim in creating a infrastructure that will combine state of the art software metrics with crowd sourced user experience to an online knowledge base that will help the WordPress enthusiasts and / or professionals built effective, secure and "healthy" websites.
+HealthyWP aims to become a platform for crowdsourcing good and bad experiences on using or combining plugins in WordPress installations. The analysis of those experiences will be available openly via a user friendly portal, enabling them to build more effective and secure WordPress websites.
 
-The project was selected for the 5th round of Mozilla Open Leaders program which will run from February to June 2018.
+On a second level we intend on extending the platform to make use of state of the art software evaluation metrics to provide further information about the source code of the plugins themselves. This way we will help the authors of the plug-ins focus on usability, security and effectiveness as they extend or maintain them.
 
 ## Summary
 
