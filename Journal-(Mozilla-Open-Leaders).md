@@ -1,5 +1,6 @@
 ### May 10-11, 2018
-- Mozilla Global Sprint 2018
+- Mozilla Global Sprint 2018.
+- Documentation added as a wiki page.
 
 ### May 9, 2018
 - Mozilla Open Leaders Interview: [Crowdsourcing WordPress experiences for “healthier” WordPress installations
