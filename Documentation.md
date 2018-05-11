@@ -11,3 +11,11 @@ Since most of the functionality is happening to the administration side (WordPre
 
 - The `admin` folder: The place where we put functionality regarding to HealthyWP plugin's page on the dashboard and or other pages of the dashboard.
 - The `includes/class-healthywp.php` file: Here we define the WordPress hooks and filters about both the admin and the public parts. 
+
+### Features & Tasks
+
+All tasks and features of the project are being defined as issues to this github repository. The project is public so feel free to contribute by adding, commenting, sending pull requests. 
+
+We encourage you to take a look at the [Read Me](https://github.com/socialmind/healthywp/blob/master/README.md) [Code of conduct](https://github.com/socialmind/healthywp/blob/master/Code-Of-Conduct.md) and [Contributing](https://github.com/socialmind/healthywp/blob/master/CONTRIBUTING.md) guidelines to learn more about the project and the community we envision around it. 
+
+We are already thrilled to have you aboard! 
