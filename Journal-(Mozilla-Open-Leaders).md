@@ -1,3 +1,7 @@
+### May 9, 2018
+- Mozilla Open Leaders Interview: [Crowdsourcing WordPress experiences for “healthier” WordPress installations
+A spotlight on HealthyWP, a 2018 Global Sprint project](https://medium.com/read-write-participate/crowdsourcing-wordpress-experiences-for-healthier-wordpress-installations-1c0eb7fd607d)
+
 ### April 30, 2018 
 - Basic business logic of the WP plug-in.
 
